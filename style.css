@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff;
+    color: #444
+}
+
+.logoBanner {
+    height: 200px;
+}
+
+.headerInfos {
+    display: flex;
+    justify-content: center;
+    padding: 30px
+}
+
+.headerInfos h1 {
+    font-family: 'Playfair Display', serif;
+    color: palevioletred
+}
+
+#links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 18px;
+}
+
+#links a {
+    text-decoration: none;
+    color: palevioletred;
+    font-family: 'Playfair Display', serif
+}
+
+#links a:hover {
+    color: rgb(182, 11, 97)
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: palevioletred
+}
+
+main {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px
+}
+
+.titulo-pagina {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px
+}
+
+.subtitulo {
+    text-align: center;
+    margin: 15px 0 50px;
+    color: #777
+}
+
+.posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px
+}
+
+.post {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    transition: .3s
+}
+
+.post:hover {
+    transform: translateY(-6px)
+}
+
+.post img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover
+}
+
+.post-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 24px;
+    flex: 1
+}
+
+.autor {
+    font-size: 13px;
+    color: palevioletred;
+    text-transform: uppercase
+}
+
+.post h2 {
+    font-family: 'Playfair Display', serif
+}
+
+.botao {
+    margin-top: auto
+}
+
+.botao a {
+    display: inline-block;
+    background: palevioletred;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px
+}
+
+.botao a:hover {
+    background-color: white;
+    color: palevioletred;
+    transition: 0.5s;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    margin-top: 60px;
+    background: #fafafa
+}
+
+@media (max-width: 768px) {
+
+    .headerInfos {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #links {
+        flex-direction: column;
+        gap: 15px;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .titulo-pagina {
+        font-size: 32px;
+    }
+
+    .post img {
+        height: 180px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+.contato {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contato label {
+    font-weight: 500;
+}
+
+.contato input,
+.contato textarea {
+    padding: 12px;
+    border: 1px solid #d8d8d8;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: "DM Sans", sans-serif;
+    outline: none;
+}
+
+.contato input:focus,
+.contato textarea:focus {
+    border-color: palevioletred;
+}
+
+.contato button {
+    width: 180px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background-color: palevioletred;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contato button:hover {
+    background-color: hotpink;
+}
